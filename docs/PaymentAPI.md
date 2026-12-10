@@ -310,8 +310,8 @@ overpaid         暗号資産の過入金額                                    
 btc              Bitcoinによる請求額（bitcoinによる決済時のみ）                  str
 mona             Monacoinによる請求額（monacoinによる決済時のみ）                str
 SKEB             Skebcoinによる請求額（Skebcoinによる決済時のみ）                str
-address          Bitcoinの決済用支払先アドレス                       str
-BIP21            bitcoinの支払いURI                                str
+address          BitcoinまたMonacoinの決済用支払先アドレス                       str
+BIP21            bitcoinまたはmonacoinの支払いURI                                str
 EIP681           SKEBでの支払いに利用可能なEIP681形式のURIです。currencyが        str
                  SKEBの場合に返却されます。
 speed            決済スピード（送信されたものまたはデフォルトで適用されたもの)   str
