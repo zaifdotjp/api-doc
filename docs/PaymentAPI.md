@@ -308,8 +308,12 @@ rate             決済時の換算レート                                    
 received         暗号資産の受取金額                                                str
 overpaid         暗号資産の過入金額                                                str
 btc              Bitcoinによる請求額（bitcoinによる決済時のみ）                  str
+mona             Monacoinによる請求額（monacoinによる決済時のみ）                str
+SKEB             Skebcoinによる請求額（Skebcoinによる決済時のみ）                str
 address          Bitcoinの決済用支払先アドレス                       str
 BIP21            bitcoinの支払いURI                                str
+EIP681           SKEBでの支払いに利用可能なEIP681形式のURIです。currencyが        str
+                 SKEBの場合に返却されます。
 speed            決済スピード（送信されたものまたはデフォルトで適用されたもの)   str
 orderNumber      送信された注文番号（送信された場合のみ）                        str
 referenceNumber  送信されたリファレンス番号（送信された場合のみ）                str

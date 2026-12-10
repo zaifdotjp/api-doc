@@ -162,12 +162,14 @@ server_time UNIX時間で換算された日本時間 int
         "funds":{
             "jpy":15320,
             "btc":1.389,
-            "xem":100.2
+            "xem":100.2,
+            "mona":2600
         },
         "deposit":{
             "jpy":20440,
             "btc":1.479,
-            "xem":100.2
+            "xem":100.2,
+            "mona":3200
         },
         "rights":{
             "info":1,
@@ -233,12 +235,14 @@ server_time UNIX時間で換算された日本時間 int
         "funds": {
             "jpy": 15320,
             "btc": 1.389,
-            "xem": 100.2
+            "xem": 100.2,
+            "mona": 2600
         },
         "deposit": {
             "jpy": 20440,
             "btc": 1.479,
-            "xem": 100.2
+            "xem": 100.2,
+            "mona": 3200
         },
         "rights": {
             "info": 1,
@@ -550,7 +554,8 @@ comment       No   コメントの追加         str
         "order_id": 0,
         "funds": {
             "jpy": 325,
-            "btc": 1.392
+            "btc": 1.392,
+            "mona": 2600
         }
     }
 }
@@ -634,7 +639,8 @@ funds    残高   dict
         "funds": {
             "jpy": 15320,
             "btc": 1.392,
-            "kaori": 0.1
+            "kaori": 0.1,
+            "mona": 2600,
         }
     }
 }
@@ -699,7 +705,7 @@ currency                                  Yes   引き出す通貨。現物公�
 address                                   Yes   送信先のアドレス                                                                                                                                                                    str
 message                                   No    送信メッセージ(XEMのみ)                                                                                                                                                             ASCII　str
 amount                                    Yes   出金額                                                                                                                                                                              numerical
-opt_fee                                   No    採掘者への手数料。ただしcurrencyがbtc以外の時に指定するとエラーとなります。                                                                                                         numerical
+opt_fee                                   No    採掘者への手数料。ただしcurrencyがbtc、mona以外の時に指定するとエラーとなります。                                                                                                         numerical
 kind                                      No    (self：本人宛、other：それ以外)　左記文字列のみ使用可能                                                                                                                             str
 beneficiary_corp_flg                      No   送金先の種別　(1：個人、2：法人)　左記のみ使用可能 kindでselfを指定した場合は不要、otherを指定した場合は必須                                                                         str
 other_vasp_name                           No   送金先の名称　vasp_master_id　でvasp情報IDに「1：その他」もしくは「47：対象法域外の海外取引所」を指定した場合は必須 max：100文字まで                                                 str
@@ -751,7 +757,8 @@ funds 残高                           dict
       "funds": {
           "jpy": 15320,
           "btc": 1.392,
-          "xem": 100.2
+          "xem": 100.2,
+          "mona": 2600
       }
 }
 ```

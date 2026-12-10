@@ -83,6 +83,10 @@ currencyにallを指定した場合、有効な全ての通貨情報を取得し
         "name": "btc",
         "is_token": false
     },
+    {
+        "name": "ETH",
+        "is_token": true
+    },
     ...
 ]
 ```
