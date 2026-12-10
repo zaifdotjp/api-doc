@@ -84,7 +84,7 @@ currencyにallを指定した場合、有効な全ての通貨情報を取得し
         "is_token": false
     },
     {
-        "name": "XCP",
+        "name": "ETH",
         "is_token": true
     },
     ...
